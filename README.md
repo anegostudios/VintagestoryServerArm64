@@ -20,7 +20,7 @@ As of 1.21 the release includes Harmony 2.4.0 which allows mods to work also on 
    - VintagestoryServer.runtimeconfig.json
    - Lib
 
-3. Download the release from this for your vintagestory version (1.20, 1.21 or 1.22 as of now) [repository](https://github.com/anegostudios/VintagestoryServerArm64/releases) and extract it.
+3. Download the release from this for your vintagestory version (1.20, 1.21, 1.22 or 1.23 as of now) [repository](https://github.com/anegostudios/VintagestoryServerArm64/releases) and extract it.
 
 4. Copy the contents of the `server` folder from the extracted files to your server location.
 
@@ -84,3 +84,12 @@ The first run will take longer, but eventually you should be able to type `/help
 * `docker volume inspect vintagestoryserverarm64_vsdata` will show the storage mount.
 * `docker compose down -v` will remove the container _along with the storage_ if you need to start over.
 * `docker compose up --build` to force rebuild from Dockerfile - this may be needed when updating Dockerfile.
+
+
+#### Dev and update notes
+Only usefull for publishing a new realese for this repository.
+
+```
+cd server
+tar -czf ../vs_server_linux-arm64_1.23.0.tar.gz ./
+```
